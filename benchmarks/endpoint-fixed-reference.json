@@ -1,0 +1,95 @@
+{
+  "recorded_utc": "2026-12-11T17:41:40.691308+00:00",
+  "environment": {
+    "host": "macOS-15.8.1-arm64-arm-64bit",
+    "fixture": "macOS Samantha, PCM16 16 kHz, JPEG color rectangles"
+  },
+  "metric": "Replay client clock from scheduled fixture end to first PCM at the local WebSocket",
+  "modes": {
+    "optimized": {
+      "turns": [
+        {
+          "scenario": "greeting",
+          "input_duration_ms": 508,
+          "replay_end_to_first_pcm_ms": 1279.1,
+          "vad_onset_ms": 45.8,
+          "vad_endpoint_ms": 496.1,
+          "expected": "(?:hello|hi|hey)",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 522.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 782.7,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.9
+          }
+        },
+        {
+          "scenario": "paused_visual",
+          "input_duration_ms": 2487,
+          "replay_end_to_first_pcm_ms": 1370.7,
+          "vad_onset_ms": 24.2,
+          "vad_endpoint_ms": 496.6,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.7,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 874.1,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "scenario": "context",
+          "input_duration_ms": 982,
+          "replay_end_to_first_pcm_ms": 1282.0,
+          "vad_onset_ms": 25.2,
+          "vad_endpoint_ms": 499.8,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.9,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 782.8,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.0
+          }
+        }
+      ],
+      "barge_in": {},
+      "model": "gemini-4-live",
+      "frame_and_token_snapshot": {
+        "version": 1,
+        "type": "metrics",
+        "frames_received": 101,
+        "frames_analyzed": 101,
+        "frames_sent": 9,
+        "frames_replaced": 0,
+        "invalid_frames": 0,
+        "video_bytes": 72825,
+        "frame_age_ms": 167,
+        "audio_queue": 0,
+        "max_audio_queue": 1,
+        "prompt_token_count": 689,
+        "response_token_count": 84,
+        "total_token_count": 827,
+        "video_tokens": 329
+      },
+      "peak_replay_scheduling_lateness_ms": 8.4,
+      "summary": {
+        "attempted": 3,
+        "successful": 3,
+        "mean_ms": 1310.6,
+        "median_ms": 1282.0,
+        "p95_ms_nearest_rank": 1370.7,
+        "below_500_ms": 0,
+        "minimum_ms": 1279.1,
+        "maximum_ms": 1370.7,
+        "percent_below_500_ms": 0.0,
+        "scoreable": 3,
+        "expected_word_matches": 3
+      }
+    }
+  }
+}

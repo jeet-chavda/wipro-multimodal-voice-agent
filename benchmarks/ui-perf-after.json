@@ -1,0 +1,1824 @@
+{
+  "recorded_utc": "2026-12-11T17:16:10.633268+00:00",
+  "environment": {
+    "host": "macOS-15.8.1-arm64-arm-64bit",
+    "fixture": "macOS Samantha, PCM16 16 kHz, JPEG color rectangles"
+  },
+  "metric": "Replay client clock from scheduled fixture end to first PCM at the local WebSocket",
+  "modes": {
+    "baseline": {
+      "turns": [
+        {
+          "round": 1,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 943.1,
+          "vad_onset_ms": 42.8,
+          "vad_endpoint_ms": 507.3,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.3,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 434.2,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.3
+          }
+        },
+        {
+          "round": 1,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1509.0,
+          "vad_onset_ms": 40.7,
+          "vad_endpoint_ms": 505.6,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.1,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 1003.3,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.3
+          }
+        },
+        {
+          "round": 1,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1276.6,
+          "vad_onset_ms": 19.6,
+          "vad_endpoint_ms": 506.5,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 522.1,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 769.1,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 1.1
+          }
+        },
+        {
+          "round": 2,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1001.3,
+          "vad_onset_ms": 40.7,
+          "vad_endpoint_ms": 506.3,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 493.5,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.6
+          }
+        },
+        {
+          "round": 2,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 978.9,
+          "vad_onset_ms": 42.5,
+          "vad_endpoint_ms": 504.7,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.2,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 473.5,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.3
+          }
+        },
+        {
+          "round": 2,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1278.9,
+          "vad_onset_ms": 21.4,
+          "vad_endpoint_ms": 506.2,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.1,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 771.5,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.2
+          }
+        },
+        {
+          "round": 3,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1201.5,
+          "vad_onset_ms": 41.6,
+          "vad_endpoint_ms": 508.7,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 692.1,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.5
+          }
+        },
+        {
+          "round": 3,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1008.5,
+          "vad_onset_ms": 41.0,
+          "vad_endpoint_ms": 504.1,
+          "expected": "blue",
+          "match": false,
+          "timing": {
+            "endpoint_backend_ms": 519.7,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 503.1,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 1.0
+          }
+        },
+        {
+          "round": 3,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1104.9,
+          "vad_onset_ms": 23.9,
+          "vad_endpoint_ms": 504.6,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.6,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 600.3,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 4,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 990.1,
+          "vad_onset_ms": 40.7,
+          "vad_endpoint_ms": 509.0,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 522.1,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 480.5,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 4,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1270.9,
+          "vad_onset_ms": 40.8,
+          "vad_endpoint_ms": 506.4,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 522.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 763.9,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 4,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1079.6,
+          "vad_onset_ms": 22.4,
+          "vad_endpoint_ms": 504.4,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 574.2,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.5
+          }
+        },
+        {
+          "round": 5,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 932.6,
+          "vad_onset_ms": 40.9,
+          "vad_endpoint_ms": 507.9,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.9,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 425.1,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 5,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1064.5,
+          "vad_onset_ms": 43.0,
+          "vad_endpoint_ms": 505.6,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 558.7,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 5,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1073.3,
+          "vad_onset_ms": 20.8,
+          "vad_endpoint_ms": 506.9,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.3,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 565.5,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.6
+          }
+        },
+        {
+          "round": 6,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1360.0,
+          "vad_onset_ms": 40.5,
+          "vad_endpoint_ms": 508.6,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 851.1,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 6,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1324.0,
+          "vad_onset_ms": 43.7,
+          "vad_endpoint_ms": 505.6,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 817.7,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.2
+          }
+        },
+        {
+          "round": 6,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1309.1,
+          "vad_onset_ms": 23.2,
+          "vad_endpoint_ms": 505.9,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 802.7,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.4
+          }
+        },
+        {
+          "round": 7,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 931.0,
+          "vad_onset_ms": 40.7,
+          "vad_endpoint_ms": 508.7,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 422.2,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 7,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1291.6,
+          "vad_onset_ms": 42.5,
+          "vad_endpoint_ms": 505.0,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 786.3,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.4
+          }
+        },
+        {
+          "round": 7,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 960.1,
+          "vad_onset_ms": 21.0,
+          "vad_endpoint_ms": 505.1,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.6,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 454.6,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.2
+          }
+        },
+        {
+          "round": 8,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 2604.9,
+          "vad_onset_ms": 41.6,
+          "vad_endpoint_ms": 509.1,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.9,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 2095.3,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 8,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1310.1,
+          "vad_onset_ms": 43.7,
+          "vad_endpoint_ms": 505.6,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.7,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 804.5,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 8,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1035.4,
+          "vad_onset_ms": 21.4,
+          "vad_endpoint_ms": 505.8,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.9,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 528.0,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.8
+          }
+        },
+        {
+          "round": 9,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 953.9,
+          "vad_onset_ms": 43.4,
+          "vad_endpoint_ms": 506.8,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 446.9,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 9,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 2498.9,
+          "vad_onset_ms": 40.9,
+          "vad_endpoint_ms": 505.7,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.4,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 1992.7,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.3
+          }
+        },
+        {
+          "round": 9,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1005.6,
+          "vad_onset_ms": 23.7,
+          "vad_endpoint_ms": 505.4,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.6,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 500.3,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.0
+          }
+        },
+        {
+          "round": 10,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1116.9,
+          "vad_onset_ms": 41.9,
+          "vad_endpoint_ms": 508.2,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 608.7,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 10,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1017.2,
+          "vad_onset_ms": 43.6,
+          "vad_endpoint_ms": 506.3,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.4,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 510.8,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 10,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1501.7,
+          "vad_onset_ms": 24.1,
+          "vad_endpoint_ms": 505.9,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.2,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 995.5,
+            "upstream_anchor": "local_endpoint",
+            "backend_send_queue_ms": 0.1
+          }
+        }
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "barge_in": {
+            "provider_ack_ms": 270.1,
+            "follow_up": {
+              "scenario": "interruption",
+              "input_duration_ms": 1738,
+              "replay_end_to_first_pcm_ms": 1249.6,
+              "vad_onset_ms": 43.1,
+              "vad_endpoint_ms": 383.1,
+              "expected": "stopped",
+              "match": true,
+              "timing": {
+                "endpoint_backend_ms": 520.8,
+                "dispatch_ms": 0.0,
+                "upstream_wait_ms": 865.9,
+                "upstream_anchor": "local_endpoint",
+                "backend_send_queue_ms": 0.5
+              }
+            }
+          },
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 135,
+            "frames_analyzed": 135,
+            "frames_sent": 27,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 218093,
+            "frame_age_ms": 79,
+            "audio_queue": 0,
+            "max_audio_queue": 4,
+            "prompt_token_count": 951,
+            "response_token_count": 34,
+            "total_token_count": 1022,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 44.9,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1242.9,
+            "median_ms": 1276.6,
+            "p95_ms_nearest_rank": 1509.0,
+            "below_500_ms": 0,
+            "minimum_ms": 943.1,
+            "maximum_ms": 1509.0,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 2,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 96,
+            "frames_sent": 19,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 153869,
+            "frame_age_ms": 199,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 675,
+            "response_token_count": 51,
+            "total_token_count": 758,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 3.5,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1086.4,
+            "median_ms": 1001.3,
+            "p95_ms_nearest_rank": 1278.9,
+            "below_500_ms": 0,
+            "minimum_ms": 978.9,
+            "maximum_ms": 1278.9,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 3,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 96,
+            "frames_sent": 19,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 154060,
+            "frame_age_ms": 40,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 673,
+            "response_token_count": 49,
+            "total_token_count": 754,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 2.1,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1105.0,
+            "median_ms": 1104.9,
+            "p95_ms_nearest_rank": 1201.5,
+            "below_500_ms": 0,
+            "minimum_ms": 1008.5,
+            "maximum_ms": 1201.5,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 2
+          }
+        },
+        {
+          "round": 4,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 95,
+            "frames_sent": 19,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 153869,
+            "frame_age_ms": 39,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 674,
+            "response_token_count": 50,
+            "total_token_count": 756,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 3.5,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1113.5,
+            "median_ms": 1079.6,
+            "p95_ms_nearest_rank": 1270.9,
+            "below_500_ms": 0,
+            "minimum_ms": 990.1,
+            "maximum_ms": 1270.9,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 5,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 96,
+            "frames_sent": 19,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 154060,
+            "frame_age_ms": 20,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 684,
+            "response_token_count": 53,
+            "total_token_count": 769,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 10.6,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1023.5,
+            "median_ms": 1064.5,
+            "p95_ms_nearest_rank": 1073.3,
+            "below_500_ms": 0,
+            "minimum_ms": 932.6,
+            "maximum_ms": 1073.3,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 6,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 101,
+            "frames_analyzed": 101,
+            "frames_sent": 20,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 162088,
+            "frame_age_ms": 20,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 678,
+            "response_token_count": 56,
+            "total_token_count": 766,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 5.8,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1331.0,
+            "median_ms": 1324.0,
+            "p95_ms_nearest_rank": 1360.0,
+            "below_500_ms": 0,
+            "minimum_ms": 1309.1,
+            "maximum_ms": 1360.0,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 7,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 91,
+            "frames_analyzed": 91,
+            "frames_sent": 18,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 145841,
+            "frame_age_ms": 19,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 673,
+            "response_token_count": 52,
+            "total_token_count": 757,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 11.4,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1060.9,
+            "median_ms": 960.1,
+            "p95_ms_nearest_rank": 1291.6,
+            "below_500_ms": 0,
+            "minimum_ms": 931.0,
+            "maximum_ms": 1291.6,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 8,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 95,
+            "frames_sent": 19,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 154251,
+            "frame_age_ms": 200,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 672,
+            "response_token_count": 41,
+            "total_token_count": 745,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 2.1,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1650.1,
+            "median_ms": 1310.1,
+            "p95_ms_nearest_rank": 2604.9,
+            "below_500_ms": 0,
+            "minimum_ms": 1035.4,
+            "maximum_ms": 2604.9,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 9,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 101,
+            "frames_analyzed": 101,
+            "frames_sent": 20,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 161897,
+            "frame_age_ms": 20,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 671,
+            "response_token_count": 47,
+            "total_token_count": 750,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 3.1,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1486.1,
+            "median_ms": 1005.6,
+            "p95_ms_nearest_rank": 2498.9,
+            "below_500_ms": 0,
+            "minimum_ms": 953.9,
+            "maximum_ms": 2498.9,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 10,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 101,
+            "frames_analyzed": 101,
+            "frames_sent": 20,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 162088,
+            "frame_age_ms": 80,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 675,
+            "response_token_count": 54,
+            "total_token_count": 761,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 1.6,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1211.9,
+            "median_ms": 1116.9,
+            "p95_ms_nearest_rank": 1501.7,
+            "below_500_ms": 0,
+            "minimum_ms": 1017.2,
+            "maximum_ms": 1501.7,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        }
+      ],
+      "summary": {
+        "attempted": 30,
+        "successful": 30,
+        "mean_ms": 1231.1,
+        "median_ms": 1092.2,
+        "p95_ms_nearest_rank": 2498.9,
+        "below_500_ms": 0,
+        "minimum_ms": 931.0,
+        "maximum_ms": 2604.9,
+        "percent_below_500_ms": 0.0,
+        "scoreable": 30,
+        "expected_word_matches": 29
+      }
+    },
+    "optimized": {
+      "turns": [
+        {
+          "round": 1,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1006.7,
+          "vad_onset_ms": 41.5,
+          "vad_endpoint_ms": 509.4,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.7,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 498.5,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 1,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1157.8,
+          "vad_onset_ms": 42.8,
+          "vad_endpoint_ms": 506.1,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 652.1,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 1,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1149.4,
+          "vad_onset_ms": 21.6,
+          "vad_endpoint_ms": 506.0,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.2,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 643.5,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 2,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1572.3,
+          "vad_onset_ms": 44.1,
+          "vad_endpoint_ms": 509.0,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 522.2,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 1063.0,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.2
+          }
+        },
+        {
+          "round": 2,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1245.6,
+          "vad_onset_ms": 43.8,
+          "vad_endpoint_ms": 505.4,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 741.0,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 2,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1197.9,
+          "vad_onset_ms": 25.4,
+          "vad_endpoint_ms": 505.3,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.4,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 692.6,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.3
+          }
+        },
+        {
+          "round": 3,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1064.2,
+          "vad_onset_ms": 45.4,
+          "vad_endpoint_ms": 508.7,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.6,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 556.6,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 3,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 3171.7,
+          "vad_onset_ms": 43.4,
+          "vad_endpoint_ms": 506.8,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 2664.3,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.3
+          }
+        },
+        {
+          "round": 3,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1091.8,
+          "vad_onset_ms": 26.0,
+          "vad_endpoint_ms": 506.4,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 585.9,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 4,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1462.2,
+          "vad_onset_ms": 45.4,
+          "vad_endpoint_ms": 507.6,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.7,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 954.6,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 4,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1430.6,
+          "vad_onset_ms": 45.3,
+          "vad_endpoint_ms": 506.9,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.3,
+            "dispatch_ms": 0.1,
+            "upstream_wait_ms": 925.6,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 4,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1234.0,
+          "vad_onset_ms": 26.4,
+          "vad_endpoint_ms": 506.4,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.6,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 727.4,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.3
+          }
+        },
+        {
+          "round": 5,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1298.1,
+          "vad_onset_ms": 42.1,
+          "vad_endpoint_ms": 508.7,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 790.1,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 5,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 992.3,
+          "vad_onset_ms": 43.9,
+          "vad_endpoint_ms": 506.8,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.3,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 483.3,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.9
+          }
+        },
+        {
+          "round": 5,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 2529.3,
+          "vad_onset_ms": 23.0,
+          "vad_endpoint_ms": 504.0,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.4,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 2025.4,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 6,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1263.3,
+          "vad_onset_ms": 43.8,
+          "vad_endpoint_ms": 508.4,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.6,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 754.8,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.6
+          }
+        },
+        {
+          "round": 6,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1093.3,
+          "vad_onset_ms": 44.4,
+          "vad_endpoint_ms": 507.3,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 587.0,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.2
+          }
+        },
+        {
+          "round": 6,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1257.4,
+          "vad_onset_ms": 24.2,
+          "vad_endpoint_ms": 503.8,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 752.7,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.6
+          }
+        },
+        {
+          "round": 7,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 2420.3,
+          "vad_onset_ms": 43.7,
+          "vad_endpoint_ms": 508.7,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.4,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 1911.8,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 7,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1456.4,
+          "vad_onset_ms": 44.7,
+          "vad_endpoint_ms": 507.0,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.4,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 948.4,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 1.4
+          }
+        },
+        {
+          "round": 7,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 2607.1,
+          "vad_onset_ms": 21.7,
+          "vad_endpoint_ms": 507.9,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 522.1,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 2098.3,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 1.3
+          }
+        },
+        {
+          "round": 8,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 959.1,
+          "vad_onset_ms": 45.8,
+          "vad_endpoint_ms": 507.3,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.1,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 451.7,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 8,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1484.8,
+          "vad_onset_ms": 43.8,
+          "vad_endpoint_ms": 505.3,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 519.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 978.2,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 1.7
+          }
+        },
+        {
+          "round": 8,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1317.4,
+          "vad_onset_ms": 20.2,
+          "vad_endpoint_ms": 506.2,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.7,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 810.3,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.6
+          }
+        },
+        {
+          "round": 9,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1086.6,
+          "vad_onset_ms": 43.0,
+          "vad_endpoint_ms": 508.2,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.5,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 578.9,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 9,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1188.8,
+          "vad_onset_ms": 45.8,
+          "vad_endpoint_ms": 506.6,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 681.9,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.7
+          }
+        },
+        {
+          "round": 9,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 1371.6,
+          "vad_onset_ms": 24.7,
+          "vad_endpoint_ms": 506.3,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 864.9,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 1.0
+          }
+        },
+        {
+          "round": 10,
+          "scenario": "static",
+          "input_duration_ms": 1634,
+          "replay_end_to_first_pcm_ms": 1071.3,
+          "vad_onset_ms": 45.9,
+          "vad_endpoint_ms": 509.2,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 521.0,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 562.5,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.2
+          }
+        },
+        {
+          "round": 10,
+          "scenario": "scene_change",
+          "input_duration_ms": 1737,
+          "replay_end_to_first_pcm_ms": 1211.6,
+          "vad_onset_ms": 43.9,
+          "vad_endpoint_ms": 505.9,
+          "expected": "blue",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.7,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 705.7,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.1
+          }
+        },
+        {
+          "round": 10,
+          "scenario": "context",
+          "input_duration_ms": 1296,
+          "replay_end_to_first_pcm_ms": 958.3,
+          "vad_onset_ms": 23.1,
+          "vad_endpoint_ms": 506.2,
+          "expected": "red",
+          "match": true,
+          "timing": {
+            "endpoint_backend_ms": 520.8,
+            "dispatch_ms": 0.0,
+            "upstream_wait_ms": 451.8,
+            "upstream_anchor": "activity_end",
+            "backend_send_queue_ms": 0.5
+          }
+        }
+      ],
+      "rounds": [
+        {
+          "round": 1,
+          "barge_in": {
+            "provider_ack_ms": 293.4,
+            "follow_up": {
+              "scenario": "interruption",
+              "input_duration_ms": 1738,
+              "replay_end_to_first_pcm_ms": 1874.7,
+              "vad_onset_ms": 42.8,
+              "vad_endpoint_ms": 383.9,
+              "expected": "stopped",
+              "match": true,
+              "timing": {
+                "endpoint_backend_ms": 520.0,
+                "dispatch_ms": 0.0,
+                "upstream_wait_ms": 1490.3,
+                "upstream_anchor": "activity_end",
+                "backend_send_queue_ms": 0.1
+              }
+            }
+          },
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 136,
+            "frames_analyzed": 136,
+            "frames_sent": 11,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 88881,
+            "frame_age_ms": 201,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 942,
+            "response_token_count": 41,
+            "total_token_count": 1022,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 7.0,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1104.6,
+            "median_ms": 1149.4,
+            "p95_ms_nearest_rank": 1157.8,
+            "below_500_ms": 0,
+            "minimum_ms": 1006.7,
+            "maximum_ms": 1157.8,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 2,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 101,
+            "frames_analyzed": 101,
+            "frames_sent": 9,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 73016,
+            "frame_age_ms": 180,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 673,
+            "response_token_count": 57,
+            "total_token_count": 762,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 55.1,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1338.6,
+            "median_ms": 1245.6,
+            "p95_ms_nearest_rank": 1572.3,
+            "below_500_ms": 0,
+            "minimum_ms": 1197.9,
+            "maximum_ms": 1572.3,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 3,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 106,
+            "frames_analyzed": 106,
+            "frames_sent": 9,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 72825,
+            "frame_age_ms": 160,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 676,
+            "response_token_count": 55,
+            "total_token_count": 758,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 2.3,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1775.9,
+            "median_ms": 1091.8,
+            "p95_ms_nearest_rank": 3171.7,
+            "below_500_ms": 0,
+            "minimum_ms": 1064.2,
+            "maximum_ms": 3171.7,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 4,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 101,
+            "frames_analyzed": 101,
+            "frames_sent": 9,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 73016,
+            "frame_age_ms": 178,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 679,
+            "response_token_count": 56,
+            "total_token_count": 767,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 33.2,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1375.6,
+            "median_ms": 1430.6,
+            "p95_ms_nearest_rank": 1462.2,
+            "below_500_ms": 0,
+            "minimum_ms": 1234.0,
+            "maximum_ms": 1462.2,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 5,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 101,
+            "frames_analyzed": 101,
+            "frames_sent": 9,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 72825,
+            "frame_age_ms": 180,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 677,
+            "response_token_count": 49,
+            "total_token_count": 758,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 14.5,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1606.6,
+            "median_ms": 1298.1,
+            "p95_ms_nearest_rank": 2529.3,
+            "below_500_ms": 0,
+            "minimum_ms": 992.3,
+            "maximum_ms": 2529.3,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 6,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 96,
+            "frames_sent": 8,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 64797,
+            "frame_age_ms": 59,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 670,
+            "response_token_count": 52,
+            "total_token_count": 754,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 6.9,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1204.7,
+            "median_ms": 1257.4,
+            "p95_ms_nearest_rank": 1263.3,
+            "below_500_ms": 0,
+            "minimum_ms": 1093.3,
+            "maximum_ms": 1263.3,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 7,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 111,
+            "frames_analyzed": 111,
+            "frames_sent": 10,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 81044,
+            "frame_age_ms": 100,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 673,
+            "response_token_count": 47,
+            "total_token_count": 741,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 3.0,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 2161.3,
+            "median_ms": 2420.3,
+            "p95_ms_nearest_rank": 2607.1,
+            "below_500_ms": 0,
+            "minimum_ms": 1456.4,
+            "maximum_ms": 2607.1,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 8,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 96,
+            "frames_sent": 8,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 64797,
+            "frame_age_ms": 39,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 674,
+            "response_token_count": 48,
+            "total_token_count": 754,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 10.1,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1253.8,
+            "median_ms": 1317.4,
+            "p95_ms_nearest_rank": 1484.8,
+            "below_500_ms": 0,
+            "minimum_ms": 959.1,
+            "maximum_ms": 1484.8,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 9,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 96,
+            "frames_analyzed": 96,
+            "frames_sent": 8,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 64797,
+            "frame_age_ms": 80,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 667,
+            "response_token_count": 52,
+            "total_token_count": 751,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 4.9,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1215.7,
+            "median_ms": 1188.8,
+            "p95_ms_nearest_rank": 1371.6,
+            "below_500_ms": 0,
+            "minimum_ms": 1086.6,
+            "maximum_ms": 1371.6,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        },
+        {
+          "round": 10,
+          "barge_in": {},
+          "model": "gemini-4-live",
+          "frame_and_token_snapshot": {
+            "version": 1,
+            "type": "metrics",
+            "frames_received": 91,
+            "frames_analyzed": 91,
+            "frames_sent": 8,
+            "frames_replaced": 0,
+            "invalid_frames": 0,
+            "video_bytes": 64797,
+            "frame_age_ms": 79,
+            "audio_queue": 0,
+            "max_audio_queue": 1,
+            "prompt_token_count": 672,
+            "response_token_count": 54,
+            "total_token_count": 774,
+            "video_tokens": 329
+          },
+          "peak_replay_scheduling_lateness_ms": 6.1,
+          "summary": {
+            "attempted": 3,
+            "successful": 3,
+            "mean_ms": 1080.4,
+            "median_ms": 1071.3,
+            "p95_ms_nearest_rank": 1211.6,
+            "below_500_ms": 0,
+            "minimum_ms": 958.3,
+            "maximum_ms": 1211.6,
+            "percent_below_500_ms": 0.0,
+            "scoreable": 3,
+            "expected_word_matches": 3
+          }
+        }
+      ],
+      "summary": {
+        "attempted": 30,
+        "successful": 30,
+        "mean_ms": 1411.7,
+        "median_ms": 1239.8,
+        "p95_ms_nearest_rank": 2607.1,
+        "below_500_ms": 0,
+        "minimum_ms": 958.3,
+        "maximum_ms": 3171.7,
+        "percent_below_500_ms": 0.0,
+        "scoreable": 30,
+        "expected_word_matches": 30
+      }
+    }
+  }
+}

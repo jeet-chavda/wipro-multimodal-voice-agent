@@ -1,0 +1,23 @@
+{
+  "mode": "baseline",
+  "fixture": "Chrome canvas MediaStream and 16 kHz synthesized voice MediaStream, silent render sink",
+  "browser_fixture_end_to_first_pcm_ms": {
+    "1": 1250.0,
+    "2": 1412.9,
+    "3": 2244.0
+  },
+  "metrics": {
+    "status-live": "Ready for your next question.",
+    "model": "gemini-4-live",
+    "first": "2345 ms",
+    "render": "2349 ms",
+    "frames": "15 / 74",
+    "quiet": "40 ms",
+    "ack": "170 ms",
+    "underruns": "0"
+  },
+  "transcript_rows": {
+    "you": 3,
+    "assistant": 3
+  }
+}

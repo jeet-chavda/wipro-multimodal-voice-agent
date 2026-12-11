@@ -1,0 +1,100 @@
+{
+  "recorded_utc": "2026-12-11T16:15:53.115762+00:00",
+  "environment": {
+    "host": "macOS-15.8.1-arm64-arm-64bit",
+    "fixture": "macOS Samantha, PCM16 16 kHz, JPEG color rectangles"
+  },
+  "metric": "Replay client clock from scheduled fixture end to first PCM at the local WebSocket",
+  "modes": {
+    "baseline": {
+      "turns": [
+        {
+          "scenario": "static",
+          "error": "TimeoutError"
+        },
+        {
+          "scenario": "scene_change",
+          "error": "TimeoutError"
+        },
+        {
+          "scenario": "context",
+          "error": "TimeoutError"
+        }
+      ],
+      "barge_in": {},
+      "model": "gemini-4-live",
+      "frame_and_token_snapshot": {
+        "version": 1,
+        "type": "metrics",
+        "frames_received": 71,
+        "frames_analyzed": 70,
+        "frames_sent": 14,
+        "frames_replaced": 0,
+        "invalid_frames": 0,
+        "video_bytes": 115066,
+        "frame_age_ms": 161,
+        "audio_queue": 0,
+        "max_audio_queue": 1,
+        "prompt_token_count": 498,
+        "response_token_count": 27,
+        "total_token_count": 557,
+        "video_tokens": 0
+      },
+      "peak_replay_scheduling_lateness_ms": 6.3,
+      "error": "TimeoutError",
+      "summary": {
+        "attempted": 3,
+        "successful": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms_nearest_rank": null,
+        "below_500_ms": 0,
+        "scoreable": 0,
+        "expected_word_matches": 0
+      }
+    },
+    "optimized": {
+      "turns": [
+        {
+          "scenario": "static",
+          "error": "Gemini did not confirm the previous turn boundary. Restart to resume safely."
+        },
+        {
+          "scenario": "scene_change",
+          "error": "Gemini did not confirm the previous turn boundary. Restart to resume safely."
+        },
+        {
+          "scenario": "context",
+          "error": "Gemini did not confirm the previous turn boundary. Restart to resume safely."
+        }
+      ],
+      "barge_in": {},
+      "model": "gemini-4-live",
+      "frame_and_token_snapshot": {
+        "version": 1,
+        "type": "metrics",
+        "frames_received": 36,
+        "frames_analyzed": 35,
+        "frames_sent": 3,
+        "frames_replaced": 0,
+        "invalid_frames": 0,
+        "video_bytes": 24657,
+        "frame_age_ms": 41,
+        "audio_queue": 0,
+        "max_audio_queue": 1
+      },
+      "peak_replay_scheduling_lateness_ms": 2.5,
+      "error": "Gemini did not confirm the previous turn boundary. Restart to resume safely.",
+      "summary": {
+        "attempted": 3,
+        "successful": 0,
+        "mean_ms": null,
+        "median_ms": null,
+        "p95_ms_nearest_rank": null,
+        "below_500_ms": 0,
+        "scoreable": 0,
+        "expected_word_matches": 0
+      }
+    }
+  }
+}

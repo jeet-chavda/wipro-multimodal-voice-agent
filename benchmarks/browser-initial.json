@@ -1,0 +1,12 @@
+{
+  "fixture": "Chrome fake camera and synthesized microphone WAV",
+  "metrics": {
+    "status-live": "Requesting microphone and camera access\u2026",
+    "model": "\u2014",
+    "first": "\u2014",
+    "frames": "\u2014",
+    "quiet": "\u2014",
+    "ack": "\u2014",
+    "underruns": "0"
+  }
+}

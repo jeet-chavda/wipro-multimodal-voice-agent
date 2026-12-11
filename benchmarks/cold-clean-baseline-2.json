@@ -1,0 +1,39 @@
+{
+  "mode": "baseline",
+  "fixture": "Chrome canvas MediaStream and 16 kHz synthesized voice MediaStream, silent render sink",
+  "browser_fixture_end_to_first_pcm_ms": {
+    "1": 1328.0
+  },
+  "metrics": {
+    "status-live": "Ready for your next question.",
+    "model": "gemini-4-live",
+    "first": "1422 ms",
+    "render": "1430 ms",
+    "frames": "11 / 43",
+    "quiet": "\u2014",
+    "ack": "\u2014",
+    "underruns": "1"
+  },
+  "transcript_rows": {
+    "you": 1,
+    "assistant": 1
+  },
+  "playback_trace": {
+    "echoes": 0,
+    "localCuts": [],
+    "localEchoScores": [],
+    "providerAcks": [],
+    "completedPlayback": [
+      1
+    ],
+    "renderedSamples": {
+      "1": 172212
+    },
+    "pcmSamples": {
+      "1": 104401
+    },
+    "renderSampleRate": 48000
+  },
+  "synthetic_loopback": false,
+  "loopback_gain": null
+}

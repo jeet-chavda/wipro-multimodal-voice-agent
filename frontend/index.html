@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wipro Voice Agent</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/live.js" type="module"></script>
+  <script src="/smoke.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="top">
+      <div>
+        <h1>Voice Agent</h1>
+        <div class="connection"><span id="state">Disconnected</span><span id="status-live" role="status">Ready to start.</span></div>
+      </div>
+      <div class="tools">
+        <button id="privacy" class="plain" type="button">Privacy</button>
+        <details class="settings">
+          <summary>Settings</summary>
+          <label for="mode">Configuration</label>
+          <select id="mode"><option value="optimized">Optimized</option><option value="baseline">Baseline</option></select>
+        </details>
+      </div>
+    </header>
+
+    <div class="layout">
+      <section class="panel" aria-labelledby="camera-heading">
+        <h2 id="camera-heading">Camera</h2>
+        <div class="view">
+          <video id="camera" autoplay playsinline muted aria-label="Local camera preview"></video>
+          <span id="camera-state">Camera off</span>
+        </div>
+        <div class="actions">
+          <button id="start" type="button" disabled>Start session</button>
+          <button id="stop" type="button" disabled>Stop</button>
+          <button id="mic-toggle" type="button" aria-pressed="false" disabled>Microphone</button>
+          <button id="cam-toggle" type="button" aria-pressed="false" disabled>Camera</button>
+        </div>
+      </section>
+      <section class="panel conversation" aria-labelledby="conversation-heading">
+        <h2 id="conversation-heading">Conversation</h2>
+        <div class="messages" tabindex="0" aria-label="Conversation transcript">
+          <p id="empty">Your conversation will appear here.</p>
+          <ol id="transcript" role="log" aria-live="polite" aria-relevant="additions text"></ol>
+        </div>
+      </section>
+    </div>
+
+    <details class="diagnostics">
+      <summary>Diagnostics</summary>
+      <dl>
+        <dt>Model</dt><dd id="model">—</dd>
+        <dt>Estimated speech end to first audio</dt><dd id="first">—</dd>
+        <dt>Estimated speech end to first render</dt><dd id="render">—</dd>
+        <dt>Speech end to endpoint, backend clock</dt><dd id="endpoint-latency">—</dd>
+        <dt>Endpoint to upstream dispatch</dt><dd id="dispatch-latency">—</dd>
+        <dt>Upstream wait including network</dt><dd id="upstream-latency">—</dd>
+        <dt>First PCM queued to WebSocket write</dt><dd id="send-latency">—</dd>
+        <dt>First browser PCM to worklet render</dt><dd id="render-gap">—</dd>
+        <dt>Estimated interruption to playback quiet</dt><dd id="quiet">—</dd>
+        <dt>Estimated interruption to provider acknowledgment</dt><dd id="ack">—</dd>
+        <dt>Manual cancellation dispatch to provider acknowledgment</dt><dd id="cancel-upstream">—</dd>
+        <dt>Frames sent / received</dt><dd id="frames">—</dd>
+        <dt>Video sent</dt><dd id="bytes">—</dd>
+        <dt>Latest frame age at send</dt><dd id="age">—</dd>
+        <dt>Reported visual tokens, last update</dt><dd id="tokens">—</dd>
+        <dt>Input queue / peak</dt><dd id="queue">—</dd>
+        <dt>Playback underruns</dt><dd id="underruns">0</dd>
+      </dl>
+      <p>Mock mode checks the local WebSocket without using the microphone, camera, or Gemini.</p>
+      <button id="run" type="button">Run WebSocket check</button>
+      <p id="status" role="status">Ready to run.</p>
+    </details>
+  </main>
+
+  <dialog id="privacy-dialog" aria-labelledby="privacy-title">
+    <form method="dialog">
+      <h2 id="privacy-title">Media and privacy</h2>
+      <p>During a session, enabled microphone audio and selected camera frames are sent to Google Gemini. Google may use free-tier inputs and outputs to improve its products. The transcript stays in this browser tab. <a href="https://aistudio.google.com/docs/pricing#gemini-4-live" target="_blank" rel="noopener noreferrer">Google’s free-tier data terms</a></p>
+      <label class="consent"><input id="consent" type="checkbox"> I consent and confirm my free-tier project has billing disabled.</label>
+      <div class="actions">
+        <button id="privacy-accept" value="accept" class="primary" type="submit" disabled>Continue</button>
+        <button value="cancel" type="submit">Close</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  background: #101010;
+  color: #f5f5f5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1260px; margin: auto; padding: clamp(18px, 4vw, 64px); }
+.top, .tools, .connection, .actions { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; }
+.top { justify-content: space-between; align-items: start; margin-bottom: 2rem; }
+h1 { margin: 0 0 .45rem; line-height: 1.05; font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; font-size: clamp(2.5rem, 6vw, 4.45rem); font-weight: 700; letter-spacing: -0.025em; }
+h2 { margin: 0; padding: 1rem 1.25rem; font-size: .92rem; font-weight: 650; }
+.connection, #camera-state, #empty, small { color: #aaa; font-size: .86rem; }
+#state { color: #e4e4e4; border: 1px solid #424242; border-radius: 30px; padding: .2rem .65rem; }
+.layout { display: grid; grid-template-columns: 1.05fr 1fr; gap: 1rem; align-items: stretch; }
+.panel { min-width: 0; background: #171717; border: 1px solid #303030; border-radius: 18px; overflow: hidden; }
+.view { position: relative; background: #080808; display: grid; place-items: center; margin: 0 .8rem; border-radius: 11px; overflow: hidden; }
+video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+#camera-state { position: absolute; inset: auto; }
+.actions { padding: .95rem .8rem; }
+button, select, .settings summary {
+  font: inherit; font-size: .86rem; color: #efefef; background: #222; border: 1px solid #414141;
+  border-radius: 8px; padding: .57rem .78rem;
+}
+button, summary { cursor: pointer; }
+button:disabled { cursor: default; opacity: .45; }
+button[aria-pressed="true"] { background: #393939; border-color: #888; }
+#start, .primary { color: #141414; background: #f5f5f5; border-color: #f5f5f5; font-weight: 650; }
+button.plain { background: transparent; }
+button:focus-visible, select:focus-visible, summary:focus-visible, .messages:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.settings { position: relative; }
+.settings summary { list-style: none; }
+.settings[open] label, .settings[open] select { position: absolute; z-index: 2; right: 0; min-width: 120px; background: #242424; }
+.settings label { top: 2.6rem; padding: .55rem .75rem; font-size: .8rem; border-radius: 8px 8px 0 0; }
+.settings select { top: 4.6rem; }
+.conversation { display: grid; grid-template-rows: auto minmax(0, 1fr); max-height: clamp(390px, 62vw, 530px); }
+.messages { min-height: 280px; overflow-y: auto; overscroll-behavior: contain; border-top: 1px solid #303030; }
+#empty { margin: 1.25rem; }
+#transcript { margin: 0; padding: .35rem 1.25rem; list-style: none; }
+.message { padding: .95rem 0; border-bottom: 1px solid #303030; }
+.message:last-child { border-bottom: 0; }
+.message strong { font-size: .8rem; color: #bdbdbd; }
+.message p { margin: .3rem 0 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+.message.you p { color: #dbdbdb; }
+.diagnostics { margin-top: 1.3rem; color: #aaa; font-size: .86rem; }
+.diagnostics summary { width: fit-content; }
+dl { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .45rem 1rem; max-width: 560px; }
+dd { margin: 0; color: #e4e4e4; text-align: right; font-variant-numeric: tabular-nums; }
+dialog { width: min(450px, calc(100% - 2rem)); padding: 1.25rem; color: #eee; background: #171717; border: 1px solid #484848; border-radius: 16px; }
+dialog::backdrop { background: #000b; }
+dialog h2, dialog .actions { padding-left: 0; }
+dialog a { color: #eee; }
+.consent { display: flex; gap: .6rem; align-items: start; font-size: .9rem; }
+@media (max-width: 680px) {
+  .layout { grid-template-columns: 1fr; }
+  .conversation { max-height: 460px; }
+  .top { margin-bottom: 1.15rem; }
+}

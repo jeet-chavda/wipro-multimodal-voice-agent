@@ -1,0 +1,38 @@
+{
+  "mode": "baseline",
+  "fixture": "Chrome canvas MediaStream and 16 kHz synthesized voice MediaStream, silent render sink",
+  "browser_fixture_end_to_first_pcm_ms": {
+    "1": 952.5
+  },
+  "metrics": {
+    "status-live": "Waiting for audio.",
+    "model": "gemini-4-live",
+    "first": "1057 ms",
+    "render": "1069 ms",
+    "frames": "25 / 124",
+    "quiet": "40 ms",
+    "ack": "209 ms",
+    "underruns": "0"
+  },
+  "transcript_rows": {
+    "you": 2,
+    "assistant": 1
+  },
+  "playback_trace": {
+    "echoes": 1,
+    "localCuts": [
+      1
+    ],
+    "providerAcks": [
+      2
+    ],
+    "renderedSamples": {
+      "1": 9192
+    },
+    "pcmSamples": {
+      "1": 32161
+    },
+    "renderSampleRate": 48000
+  },
+  "synthetic_loopback": true
+}
